@@ -1,6 +1,5 @@
 
 #include <stdio.h>
-#include <stdlib.h>
 
 void quickSort(int arr[], int low, int high)
 {
@@ -40,37 +39,27 @@ int main()
     int n;
 
     printf("Enter number of elements: ");
-    if (scanf("%d", &n) != 1 || n <= 0)
+    scanf("%d", &n);
+
+    if (n <= 0 || n > 100)
     {
         printf("Invalid size\n");
         return 1;
     }
 
-    int *arr = malloc((size_t)n * sizeof(int));
-
-    if (arr == NULL)
-    {
-        printf("Memory allocation failed\n");
-        return 1;
-    }
+    int arr[100];
 
     printf("Enter elements:\n");
+
     for (int i = 0; i < n; i++)
-    {
-        if (scanf("%d", &arr[i]) != 1)
-        {
-            printf("Invalid input\n");
-            free(arr);
-            return 1;
-        }
-    }
+        scanf("%d", &arr[i]);
 
     quickSort(arr, 0, n - 1);
 
     printf("Sorted array:\n");
+
     for (int i = 0; i < n; i++)
         printf("%d ", arr[i]);
 
-    free(arr);
     return 0;
 }
