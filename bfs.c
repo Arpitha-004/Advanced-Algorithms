@@ -26,7 +26,6 @@ int startVertex, bool visited[])
 {
     int queue[MAX_VERTICES];
     int front = 0, rear = 0;
-    bool first = true;
 
     visited[startVertex] = true;
     queue[rear++] = startVertex;
@@ -37,11 +36,7 @@ int startVertex, bool visited[])
     {
         int vertex = queue[front++];
 
-        if(!first)
-            printf(" ");
-
-        printf("%d", vertex);
-        first = false;
+        printf("%d ", vertex);
 
         for(int i=0; i<vertices; i++)
         {
@@ -53,7 +48,6 @@ int startVertex, bool visited[])
         }
     }
 
-    printf("\n");
 }
 
 bool isConnected(int vertices,
