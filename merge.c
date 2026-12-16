@@ -56,7 +56,8 @@ int main()
     int n;
 
     printf("Enter number of elements: ");
-    if (scanf("%d", &n) != 1 || n <= 0)
+    scanf("%d", &n);
+    if (n != 1 || n <= 0)
     {
         printf("Invalid size\n");
         return 1;
