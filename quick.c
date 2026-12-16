@@ -6,7 +6,7 @@ void quickSort(int arr[], int low, int high)
     if (low < high)
     {
         int pivot = arr[low];
-        int i = low + 1;
+        int i = low;
         int j = high;
 
         while (i <= j)
