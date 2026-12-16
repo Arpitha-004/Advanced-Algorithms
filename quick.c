@@ -14,7 +14,7 @@ void quickSort(int arr[], int low, int high)
             while (i <= high && arr[i] <= pivot)
                 i++;
 
-            while (arr[j] > pivot)
+            while (j>=0 && arr[j] > pivot)
                 j--;
 
             if (i < j)
