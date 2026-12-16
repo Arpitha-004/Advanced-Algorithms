@@ -1,15 +1,5 @@
 
 #include <stdio.h>
-
- void quickSort(int arr[], int low, int high)
-    {
-        // code here
-        if(low < high){
-            int p = partition(arr,low,high);
-            quickSort(arr,low,p-1);
-            quickSort(arr,p+1,high);
-        }
-
 int partition(int arr[], int low, int high)
 {
 
@@ -39,6 +29,16 @@ int partition(int arr[], int low, int high)
 
     return j;
 }
+ void quickSort(int arr[], int low, int high)
+    {
+        // code here
+        if(low < high){
+            int p = partition(arr,low,high);
+            quickSort(arr,low,p-1);
+            quickSort(arr,p+1,high);
+        }
+    }
+
 
 int main()
 {
