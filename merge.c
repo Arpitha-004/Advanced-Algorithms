@@ -74,12 +74,7 @@ int main()
     printf("Enter elements:\n");
     for (int i = 0; i < n; i++)
     {
-        if (scanf("%d", &arr[i]) != 1)
-        {
-            printf("Invalid input\n");
-            free(arr);
-            return 1;
-        }
+        scanf("%d", &arr[i]);
     }
 
     mergeSort(arr, 0, n - 1);
